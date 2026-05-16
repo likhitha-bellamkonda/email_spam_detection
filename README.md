@@ -59,8 +59,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ---
 ### 🧠 Sample Prediction
-Email Text	                        |  Prediction
-Congratulations! You won a lottery	|  Spam
+Email Text	                        |  Prediction |
+Congratulations! You won a lottery	|  Spam  |
 Meeting scheduled at 5 PM	          |  Not Spam
 
 -----
@@ -75,9 +75,9 @@ Check out the deployed Streamlit app here:
 This project is deployed using **Streamlit Cloud**.
 -------------
 ### 📌 Future Improvements
--Deep Learning based prediction
--Better text preprocessing
--Email API integration
+- Deep Learning based prediction
+- Better text preprocessing
+- Email API integration
 ----------
 ### 👩‍💻 Author
 
