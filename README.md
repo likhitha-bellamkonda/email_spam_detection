@@ -59,9 +59,9 @@ pip install -r requirements.txt
 streamlit run app.py
 ---
 ### 🧠 Sample Prediction
-Email Text	                          Prediction
-Congratulations! You won a lottery	  Spam
-Meeting scheduled at 5 PM	            Not Spam
+Email Text	                        |  Prediction
+Congratulations! You won a lottery	|  Spam
+Meeting scheduled at 5 PM	          |  Not Spam
 
 -----
 ## 🌐 Live Demo
